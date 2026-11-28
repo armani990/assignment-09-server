@@ -2357,3 +2357,4 @@ app.post(
 app.listen(port, () => {
     console.log(`PizzaHub server is running on port ${port}`);
 });
+export default app;
