@@ -8,7 +8,7 @@ The API uses MongoDB for application data and Better Auth JWTs to verify authent
 
 - **Client repository:** https://github.com/armani990/assignment-09
 - **Server repository:** https://github.com/armani990/assignment-09-server
-- **Live API:** Not deployed yet
+- **Live API:** https://assignment-09-server-iota.vercel.app
 
 ## Main Responsibilities
 
@@ -230,4 +230,4 @@ The server uses these MongoDB collections:
 - Only approved menu items are returned by the public menu endpoints.
 - Premium subscription state is updated through verified Stripe webhook processing.
 - Admin accounts should be assigned securely and must not be created through public registration.
-- The live API URL will be added after deployment.
+- The API is deployed on Vercel and is used by the live PizzaHub client.
