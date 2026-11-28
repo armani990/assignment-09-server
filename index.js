@@ -1405,6 +1405,7 @@ app.patch(
 
             res.status(200).json({
                 message: "Order cancelled successfully",
+                cancelledAt,
             });
         } catch (error) {
             console.error("Cancel Customer Order Error:", error);
