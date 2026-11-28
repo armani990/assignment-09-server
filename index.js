@@ -1364,6 +1364,8 @@ app.patch(
                 });
             }
 
+            const cancelledAt = new Date();
+
             const result = await ordersCollection.updateOne(
                 {
                     _id: new ObjectId(id),
@@ -1373,12 +1375,12 @@ app.patch(
                 {
                     $set: {
                         status: "cancelled",
-                        updatedAt: new Date(),
+                        updatedAt: cancelledAt,
                     },
                     $push: {
                         statusHistory: {
                             status: "cancelled",
-                            timestamp: new Date(),
+                            updatedAt: cancelledAt,
                         },
                     },
                 }
